@@ -8,6 +8,7 @@
 | 장 | 블로그 정리 | 코드 |
 | --- | --- | --- |
 | 1장 인과추론 소개 | [블로그](https://jsmak.tistory.com/entry/%EC%8B%A4%EB%AC%B4%EB%A1%9C-%ED%86%B5%ED%95%98%EB%8A%94-%EC%9D%B8%EA%B3%BC%EC%B6%94%EB%A1%A0-with-%ED%8C%8C%EC%9D%B4%EC%8D%AC-1%EC%9E%A5-%EC%9D%B8%EA%B3%BC%EC%B6%94%EB%A1%A0-%EC%86%8C%EA%B0%9C) | [01장-인과추론 소개.ipynb](01장_인과추론_소개/01장-인과추론%20소개.ipynb) |
+| 2장 무작위 실험 및 기초 통계 리뷰 | 작성 중 | [02장-무작위 실험 및 기초 통계 리뷰.ipynb](02장_무작위_실험_및_기초_통계_리뷰/02장-무작위%20실험%20및%20기초%20통계%20리뷰.ipynb) |
 
 ## 폴더 구조
 
@@ -17,6 +18,11 @@ causal-inference-python-study/
 │   ├── 01장-인과추론 소개.ipynb
 │   └── data/
 │       └── xmas_sales.csv
+├── 02장_무작위_실험_및_기초_통계_리뷰/
+│   ├── 02장-무작위 실험 및 기초 통계 리뷰.ipynb
+│   └── data/
+│       ├── cross_sell_email.csv
+│       └── enem_scores.csv
 ├── LICENSE-original-code
 └── README.md
 ```
@@ -26,11 +32,12 @@ causal-inference-python-study/
 ## 실행 환경
 
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter
+pip install pandas numpy scipy matplotlib seaborn jupyter
 ```
 
 - Python 3.12 이상
-- pandas, numpy, matplotlib, seaborn
+- pandas, numpy, scipy, matplotlib, seaborn
+- 2장 그래프는 한글 글꼴로 `Malgun Gothic`(Windows)을 사용합니다. Mac에서는 첫 코드 셀의 글꼴을 `AppleGothic`으로 바꿔 주세요.
 
 ## 원본 코드와의 차이
 
@@ -39,6 +46,7 @@ pip install pandas numpy matplotlib seaborn jupyter
 - 흑백(회색 단계)이던 그래프를 색상으로 구분했습니다. (처치군: 주황빨강, 대조군: 파랑)
 - `pd.DataFrame(...).assign(y=lambda d: ...)` 체인을 열을 하나씩 추가하는 코드로 풀었습니다.
 - 각 코드에 한글 주석을 달았습니다.
+- 2장: 검정력 그림을 새로 그리고, 신뢰구간 반복 시뮬레이션과 분산 차이를 반영한 표본 크기 계산을 추가했습니다.
 
 ## 출처 및 라이선스
 
